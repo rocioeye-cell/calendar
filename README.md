@@ -32,7 +32,7 @@ beclass_to_calendar.py（爬取 + 去重）
 |---|---|
 | `GOOGLE_CREDENTIALS_JSON` | 服務帳戶 JSON 金鑰檔的完整內容 |
 | `GOOGLE_CALENDAR_ID` | 目標 Google 日曆的 ID |
-| `LINE_NOTIFY_TOKEN`（可選） | LINE Notify 個人權杖，沒有設定時就不會發通知 |
+| `LINE_NOTIFY_TOKEN`（可選） | LINE Notify 個人權杖，沒有設定時就不會發通知（申請步驟見 [docs/line_notify_setup.md](docs/line_notify_setup.md)） |
 
 ### Step 3 — 執行
 
